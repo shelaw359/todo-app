@@ -58,8 +58,8 @@ export default function App() {
     <div
       className={
         theme === "dark"
-          ? "dark bg-gray-900 text-white min-h-screen p-4"
-          : "bg-white text-black min-h-screen p-4"
+          ? "dark bg-purple-800 text-white min-h-screen p-4"
+          : "bg-purple-100 text-black min-h-screen p-4"
       }
     >
       <div className="flex justify-between items-center mb-4">
